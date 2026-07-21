@@ -1,0 +1,11 @@
+Customer_ID,Customer_Name,Gender,Age,City,Product,Category,Quantity,Cost_Price,Selling_Price,Order_Date,Payment_Method,Order_Status
+1,Rahul Sharma,Male,25,Delhi,Laptop,Electronics,1,45000,52000,2026-01-10,Credit Card,Delivered
+2,Priya Verma,Female,30,Mumbai,Headphones,Electronics,2,1200,1800,2026-01-12,UPI,Delivered
+3,Amit Kumar,Male,28,Pune,Shoes,Fashion,1,1800,2500,2026-01-14,Cash,Delivered
+4,Neha Singh,Female,24,Delhi,T-Shirt,Fashion,3,400,700,2026-01-16,Debit Card,Pending
+5,Rohan Gupta,Male,35,Jaipur,Smartphone,Electronics,1,18000,22000,2026-01-18,UPI,Delivered
+6,Anjali Mehta,Female,27,Lucknow,Watch,Accessories,1,2200,3200,2026-01-20,Credit Card,Cancelled
+7,Vikas Yadav,Male,32,Noida,Bag,Fashion,2,900,1400,2026-01-22,Cash,Delivered
+8,Simran Kaur,Female,29,Chandigarh,Laptop,Electronics,1,46000,54000,2026-01-24,Credit Card,Delivered
+9,Karan Patel,Male,31,Ahmedabad,Keyboard,Electronics,2,900,1400,2026-01-25,UPI,Delivered
+10,Pooja Sharma,Female,26,Delhi,Mouse,Electronics,3,300,600,2026-01-27,Debit Card,Pending
